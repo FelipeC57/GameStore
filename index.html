@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Loja</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Minha Loja</h1>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#carrinho">Carrinho</a>
+        </nav>
+    </header>
+    <main>
+        <section class="banner" id="inicio">
+            <h2>Sua próxima <span>aventura</span> começa aqui!</h2>
+            <p>Jogos e acessórios para você jogar sem limites.</p>
+
+            <a href="#produtos">
+                <button class="botao">Ver produtos</button>
+            </a>
+        </section>
+
+        <h2 class="titulo" id="produtos">Nossos Produtos</h2>
+
+        <section class="produtos">
+
+            <article class="produto">
+                <img src="img/PS5.jpeg" alt="Console PlayStation 5" loading="lazy" decoding="async">
+
+                <h3>PlayStation 5</h3>
+                <p>Console de última geração.</p>
+                <p class="preco">R$ 4.499,00</p>
+                <p class="estoque" id="estoque1">Estoque: 5</p>
+
+                <button class="botao" onclick="clicouNoBotao(produto1, 'estoque1')">
+                    Comprar
+                </button>
+            </article>
+
+            <article class="produto">
+                <img src="img/Teclado.jpeg" alt="Teclado gamer" loading="lazy" decoding="async">
+
+                <h3>Teclado Gamer</h3>
+                <p>Teclas iluminadas RGB.</p>
+                <p class="preco">R$ 299,90</p>
+                <p class="estoque" id="estoque2">Estoque: 7</p>
+
+                <button class="botao" onclick="clicouNoBotao(produto2, 'estoque2')">
+                    Comprar
+                </button>
+            </article>
+
+            <article class="produto">
+                <img src="img/Headset.jpeg" alt="Headset gamer" loading="lazy" decoding="async">
+
+                <h3>Headset Gamer</h3>
+                <p>Som imersivo para jogar.</p>
+                <p class="preco">R$ 249,90</p>
+                <p class="estoque" id="estoque3">Estoque: 6</p>
+
+                <button class="botao" onclick="clicouNoBotao(produto3, 'estoque3')">
+                    Comprar
+                </button>
+            </article>
+
+            <article class="produto">
+                <img src="img/Mouse.jpeg" alt="Mouse gamer" loading="lazy" decoding="async">
+
+                <h3>Mouse Gamer</h3>
+                <p>Precisão nas partidas.</p>
+                <p class="preco">R$ 179,90</p>
+                <p class="estoque" id="estoque4">Estoque: 9</p>
+
+                <button class="botao" onclick="clicouNoBotao(produto4, 'estoque4')">
+                    Comprar
+                </button>
+            </article>
+
+        </section>
+
+        <section class="carrinho" id="carrinho">
+            <h2>Carrinho de compras</h2>
+
+            <p>Quantidade de itens: <span id="quantidade" aria-live="polite">0</span></p>
+
+            <p>
+                Valor total:
+                <strong id="total" aria-live="polite">R$ 0,00</strong>
+            </p>
+
+            <button class="botao" onclick="finalizarCompra()">
+                Finalizar compra
+            </button>
+        </section>
+    </main>
+</body>
+
+</html>
